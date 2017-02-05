@@ -13,3 +13,8 @@ En la primera sesión se instalo el Software de Oculus. [El cual se encuentra di
 ![Instalación 6](https://github.com/JairoBm13/Ambientes3D/blob/master/Imagenes/Install.PNG?raw=true)
 
 ![Instalación 7](https://github.com/JairoBm13/Ambientes3D/blob/master/Imagenes/accout.PNG?raw=true)
+
+Después de realizar la instalación, se recomienda crear una cuenta para _Oculus_ y conectar el dispositivo.
+Lastimosamente en mi computador personal no es posible usar el _Oculus_, por lo tanto solo sera usado para desarrollo.
+
+A continuación se procede onl a instalación del SDK en el siguiente [enlace](Instalación SDK).
