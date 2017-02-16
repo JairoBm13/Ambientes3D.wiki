@@ -14,7 +14,13 @@ Para poder utilizar contenido creado en _Unity_ enn Vr solo es necesario hacer l
 
 ![VR Supported](https://github.com/JairoBm13/Ambientes3D/blob/master/Imagenes/VRsupported.PNG?raw=true)
 
-Ya con eso e juego puede ser corrido en _Oculus_. Hay un video del juego, pero no he terminado la edición. Adicional a eso empecé a leer tutoriales/guias de buenas practicas para desarrollar para VR. Esta guia se puede encontrar [acá](https://developer3.oculus.com/documentation/intro-vr/latest/concepts/book-bp/).
+Ya con eso e juego puede ser corrido en _Oculus_. 
+
+Hay un [video](https://youtu.be/1LLvG2ugdp4) del juego, pero no he terminado la edición. Adicional a eso empecé a leer tutoriales/guias de buenas practicas para desarrollar para VR.
+
+Se verificó el uso de cámara fija y cámara libre dentro de la esfera, en primera persona.
+
+Esta guia se puede encontrar [acá](https://developer3.oculus.com/documentation/intro-vr/latest/concepts/book-bp/).
 
 Resumiendo pude encontrar lo siguiente: 
 
