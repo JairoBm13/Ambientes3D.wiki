@@ -6,4 +6,5 @@
    2. [Instalación SDK](Instalación SDK Oculus)
    3. [Primeros tutoriales](Tutorial 1)
    4. [Segundo tutorial - Entendiendo el SDK](Tutorial 2)
+   5. [Tercer tutorial - Uso de sensore HDM](Tutorial 3)
 3. Proceso *_Leap_*
