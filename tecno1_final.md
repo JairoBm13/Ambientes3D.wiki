@@ -4,7 +4,8 @@ integrar todo lo que se hizo a lo largo de las diferentes semanas. Se logro baja
 ``` C#
 void Update () {
     transform.position = 
-        Vector3.SmoothDamp(transform.position, player.transform.position + offset, ref velocity, 0.7F);
+        Vector3.SmoothDamp(transform.position, 
+           player.transform.position + offset, ref velocity, 0.7F);
     transform.rotation = player.transform.rotation;
 }
 ```
